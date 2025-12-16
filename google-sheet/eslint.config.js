@@ -7,6 +7,10 @@ import { defineConfig, globalIgnores } from 'eslint/config'
 export default defineConfig([
   globalIgnores(['dist']),
   {
+    env: {
+      "node": true,
+      "commonjs": true,
+    },
     files: ['**/*.{js,jsx}'],
     extends: [
       js.configs.recommended,

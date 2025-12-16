@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
 
-const SPREADSHEET_ID = "1AN7cQZHWlfGCZhvCpnfDo6yDANaVHAJ8S7HbqmefJpg";
-const API_KEY = "AIzaSyCqz2k4QzvriUU7NyJlQDLufPQ21CEVvIk";
+const SPREADSHEET_ID = import.meta.env.VITE_SPREADSHEET_ID;
+const API_KEY = import.meta.env.VITE_API_KEY;
+const noImage = import.meta.env.VITE_NO_IMAGE;
 
-const noImage =
-    "https://static.vecteezy.com/system/resources/thumbnails/022/059/000/small_2x/no-image-available-icon-vector.jpg";
 
 const normalizeImageUrl = (value) => {
     if (!value) return noImage;
